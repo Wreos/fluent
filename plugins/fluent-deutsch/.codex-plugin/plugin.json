@@ -1,0 +1,20 @@
+{
+  "name": "fluent-deutsch",
+  "version": "0.3.0+codex.20260914184828",
+  "description": "German practice in Codex, adapted from m98/fluent. Spaced repetition, writing, vocabulary and progress.",
+  "author": {
+    "name": "Mohammad Kermani; local Codex adaptation"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Fluent Deutsch",
+    "shortDescription": "German practice with progress saved locally.",
+    "longDescription": "Twelve language learning skills adapted for Codex. Dedicated German learner data, explicit session saves and backups.",
+    "developerName": "m98 / local adaptation",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "\u041d\u0430\u0447\u043d\u0438 15-\u043c\u0438\u043d\u0443\u0442\u043d\u043e\u0435 \u0437\u0430\u043d\u044f\u0442\u0438\u0435 \u043d\u0435\u043c\u0435\u0446\u043a\u0438\u043c \u0441 Fluent Deutsch."
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/m98/fluent"
+}
